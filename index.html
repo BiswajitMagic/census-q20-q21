@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#123b72">
+<title>Census 2027 | Q20 & Q21 Search Help — Bangla Digital Guide</title>
+<style>
+:root{font-family:system-ui,"Noto Sans Bengali","Nirmala UI",sans-serif;color:#18263b;background:#f2f6fb}
+*{box-sizing:border-box}body{margin:0;padding:16px;line-height:1.55}
+main{max-width:760px;margin:auto}.hero{background:linear-gradient(135deg,#102f5d,#14749b);color:#fff;padding:24px 20px;border-radius:20px}
+.brand{font-size:12px;letter-spacing:.08em;font-weight:800;opacity:.9}.hero h1{font-size:clamp(24px,5vw,34px);line-height:1.2;margin:9px 0}.hero p{margin:0;color:#e5f2ff}
+.panel{background:#fff;padding:18px;border-radius:17px;margin:15px 0;box-shadow:0 5px 22px #14233b0d;border:1px solid #e5edf6}
+h2{font-size:20px;margin:0 0 8px}.muted{color:#5b6b80;font-size:14px}
+.field{display:block;font-weight:750;margin:14px 0 7px}input{width:100%;font:inherit;font-size:17px;padding:14px;border:1px solid #c8d5e4;border-radius:12px;outline-color:#2679b7}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+.card{border:1px solid #dce6f1;border-radius:15px;padding:15px;display:flex;flex-direction:column;gap:9px}
+.q{font-weight:850;font-size:18px;color:#174b7b}.pill{font-size:11px;font-weight:800;background:#eaf4ff;color:#17558b;padding:4px 8px;border-radius:99px;align-self:flex-start}
+.card p{font-size:14px;color:#53647a;margin:0;flex:1}
+a.btn,button{display:inline-flex;align-items:center;justify-content:center;text-align:center;border:0;border-radius:11px;padding:12px 14px;font:inherit;font-weight:800;text-decoration:none;cursor:pointer}
+a.btn{background:#145c91;color:#fff}button{background:#eaf1f8;color:#17456c}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.actions>*{flex:1}
+.tip{background:#fff8e9;border-left:4px solid #e2a02d;padding:13px;border-radius:10px;font-size:14px;margin-top:13px}
+.steps{padding-left:20px;margin:8px 0}.steps li{margin:7px 0}
+footer{font-size:12px;color:#65758a;text-align:center;padding:12px}
+@media(max-width:560px){body{padding:10px}.cards{grid-template-columns:1fr}.hero{padding:20px 16px}.panel{padding:15px}}
+</style>
+</head>
+<body><main>
+<header class="hero">
+<div class="brand">বাংলা DIGITAL GUIDE · CENSUS 2027</div>
+<h1>Q20 & Q21 Search Assistant</h1>
+<p>সারা ভারতের জন্য পেশা ও কর্মস্থলের কাজ খুঁজুন। বাংলা বা English-এ লিখে সঠিক সরকারি classification খুঁজতে সাহায্য নিন।</p>
+</header>
+
+<section class="panel">
+<h2>আপনি কী খুঁজতে চান?</h2>
+<p class="muted">নিচে কাজের নাম লিখুন। তারপর Q20 বা Q21-এর সরকারি সার্চ খুলে সেখানে একই শব্দ paste করুন।</p>
+<label class="field" for="term">পেশা / কাজ / ব্যবসার বিবরণ</label>
+<input id="term" type="search" placeholder="যেমন: ধান চাষি, শিক্ষক, ইলেকট্রিশিয়ান, মাছের ব্যবসা" autocomplete="off">
+<div class="actions">
+<button type="button" onclick="copyTerm()">লেখাটি কপি করুন</button>
+<button type="button" onclick="clearTerm()">মুছে দিন</button>
+</div>
+<div id="msg" class="muted" aria-live="polite"></div>
+</section>
+
+<section class="cards">
+<article class="card">
+<span class="pill">QUESTION 20</span>
+<div class="q">Occupation · NCO 2015</div>
+<p><b>ব্যক্তি নিজে কী কাজ করেন?</b><br>যেমন: কৃষক, শিক্ষক, বাসচালক, রাজমিস্ত্রি, দর্জি, নার্স। ব্যক্তির নিজের পেশা বা কাজের ধরন অনুযায়ী খুঁজুন।</p>
+<a class="btn" href="https://ncofinder.mospi.gov.in/search" target="_blank" rel="noopener">Q20 সরকারি সার্চ খুলুন ↗</a>
+</article>
+<article class="card">
+<span class="pill">QUESTION 21</span>
+<div class="q">Industry · NIC 2025</div>
+<p><b>যে প্রতিষ্ঠান/ব্যবসায় কাজ করেন, সেটি কী কাজ করে?</b><br>যেমন: ধান চাষ, স্কুল, হাসপাতাল, কাপড় তৈরি, খুচরা দোকান, পরিবহন পরিষেবা।</p>
+<a class="btn" href="https://nicfinder.mospi.gov.in/" target="_blank" rel="noopener">Q21 সরকারি সার্চ খুলুন ↗</a>
+</article>
+</section>
+
+<section class="panel">
+<h2>কীভাবে ব্যবহার করবেন?</h2>
+<ol class="steps">
+<li>উপরের ঘরে পেশা বা প্রতিষ্ঠানের কাজ লিখুন।</li>
+<li>Q20 হলে “Q20 সরকারি সার্চ” খুলুন; Q21 হলে “Q21 সরকারি সার্চ” খুলুন।</li>
+<li>সার্চ বক্সে আপনার লেখা paste করে ফলাফল দেখুন।</li>
+<li>ফলাফলের code ও category PE App-এর dropdown এবং সরকারি Census নির্দেশিকার সঙ্গে মিলিয়ে নিন।</li>
+</ol>
+<div class="tip"><b>মনে রাখবেন:</b> Q20 এবং Q21 আলাদা। একই ব্যক্তির Q20 হবে তাঁর নিজের কাজ; Q21 হবে তাঁর কর্মস্থল/প্রতিষ্ঠানের অর্থনৈতিক কার্যকলাপ। ব্যক্তি একাধিক কাজ করলে Census-এর নির্দিষ্ট নির্দেশিকা অনুসরণ করুন।</div>
+</section>
+
+<section class="panel">
+<h2>সরকারি তথ্য ও সহায়িকা</h2>
+<p class="muted">NCO Finder হলো MoSPI-এর NCO-2015 occupation search; এর সরকারি ম্যানুয়াল অনুযায়ী বাংলা, হিন্দি ও English-এ সার্চ করা যায়। NIC Finder হলো NIC code-এর AI semantic search এবং একাধিক ভারতীয় ভাষায় natural-language query সমর্থন করে।</p>
+<p><a href="https://datainnovation.mospi.gov.in/User%20Manual-%20NCO%20AI%20Tool.pdf" target="_blank" rel="noopener">NCO Finder সরকারি User Manual ↗</a></p>
+<p><a href="https://datainnovation.mospi.gov.in/User%20Manual%20Semantic%20Search%20for%20NIC%20Code.pdf" target="_blank" rel="noopener">NIC Finder সরকারি User Manual ↗</a></p>
+<p><a href="https://www.mospi.gov.in/nic-2025-codefinder" target="_blank" rel="noopener">NIC 2025 Code Finder ↗</a></p>
+</section>
+<footer>Bangla Digital Guide · Census 2027 সহায়ক পেজ<br>এটি সরকারি ওয়েবসাইট নয়। Classification-এর চূড়ান্ত নির্বাচন PE App-এর dropdown ও সরকারি নির্দেশিকা অনুযায়ী করবেন। সরকারি সার্চ খুলতে ইন্টারনেট লাগবে।</footer>
+</main>
+<script>
+const term=document.getElementById('term'),msg=document.getElementById('msg');
+function copyTerm(){const v=term.value.trim();if(!v){msg.textContent='আগে কাজ বা পেশার নাম লিখুন।';return}
+if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(v).then(()=>msg.textContent='কপি হয়েছে। এখন Q20 বা Q21 সার্চে paste করুন।').catch(()=>msg.textContent='লেখাটি select করে Copy করুন: '+v)}
+else{term.select();msg.textContent='লেখাটি select করা হয়েছে—Copy করে সরকারি সার্চে paste করুন।'}}
+function clearTerm(){term.value='';msg.textContent='লেখা মুছে দেওয়া হয়েছে।';term.focus()}
+</script>
+</body></html>
